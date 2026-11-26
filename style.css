@@ -33,37 +33,10 @@
   .passage {
     flex-direction: column;
   }
+
   .copyone,
   .copytwo,
   .copythree {
-    height: 110px;
-  }
-}
-@media (max-width: 649px) {
-  .copyone,
-  .copytwo,
-  .copythree {
-    height: 140px;
-  }
-}
-@media (max-width: 567px) {
-  .copyone,
-  .copytwo,
-  .copythree {
-    height: 170px;
-  }
-}
-@media (max-width: 451px) {
-  .copyone,
-  .copytwo,
-  .copythree {
-    font-size: small;
-  }
-}
-@media (max-width: 379px) {
-  .copyone,
-  .copytwo,
-  .copythree {
-    font-size: small;
+    height: fit-content;
   }
 }
